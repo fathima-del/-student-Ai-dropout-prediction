@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Prediction Result</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Page background */
+body{
+    font-family: Arial, sans-serif;
+    height:100vh;
+    background: linear-gradient(135deg,#74ebd5,#9face6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Result container */
+.container{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    width:420px;
+}
+
+/* Heading styles */
+h1{
+    color:#333;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-top:10px;
+    margin-bottom:15px;
+    color:#555;
+}
+
+/* Result highlight */
+.result{
+    font-size:28px;
+    font-weight:bold;
+    color:#e74c3c;
+    margin-bottom:25px;
+}
+
+/* Button style */
+a{
+    text-decoration:none;
+    padding:12px 25px;
+    background:#4CAF50;
+    color:white;
+    border-radius:6px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+/* Hover effect */
+a:hover{
+    background:#2e8b57;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prediction Result</h1>
+
+<h2>Dropout Risk Level :</h2>
+
+<div class="result">
+{{result}}
+</div>
+
+<a href="/predict/">Predict Another</a>
+
+</div>
+
+</body>
+
+</html>
